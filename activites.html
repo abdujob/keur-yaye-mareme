@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Activités - Keur Yaye Mareme</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .activity-detail-section {
+            padding: 50px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .activity-detail-section:last-child {
+            border-bottom: none;
+        }
+
+        .activity-row {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .activity-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .activity-image {
+            flex: 1;
+            height: 300px;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .activity-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .activity-placeholder-text {
+            color: #888;
+            font-style: italic;
+        }
+
+        .activity-content {
+            flex: 1;
+        }
+
+        .activity-content h2 {
+            color: var(--color-primary);
+            margin-top: 0;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <img src="images/logo.jpeg" alt="KEUR YAYE MAREME." class="logo-image">
+                <strong>KEUR YAYE MAREME</strong>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="activites.html" style="color: var(--color-primary); font-weight: 600;">Yaye Mareme
+                            Farm</a></li>
+                    <li><a href="pisciculture.html">Pisciculture</a></li>
+                    <li><a href="a-propos.html">À Propos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="hero-overlay">
+            <h1 style="color: white; margin: 0;">Nos Activités Agricoles</h1>
+        </div>
+    </div>
+
+    <!-- INTRODUCTION YAYE MAREME FARM -->
+    <div class="container" style="text-align: center; padding: 60px 20px; max-width: 900px;">
+        <h2 style="color: var(--color-primary);">Bienvenue à Yaye Mareme Farm</h2>
+        <p style="font-size: 1.1em; line-height: 1.8; color: #555;">
+            Au-delà de notre expertise reconnue dans la riziculture, <strong>Yaye Mareme Farm</strong> est un véritable
+            écosystème agricole diversifié.
+            Nous croyons fermement que la richesse de notre terre doit s'exprimer à travers une variété de cultures.
+            C'est pourquoi nous avons développé une ferme polyvalente où chaque plante est cultivée avec passion,
+            savoir-faire et respect de l'environnement,
+            pour vous offrir des produits frais, sains et locaux toute l'année.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <!-- RIZ -->
+
+
+        <!-- PASTÈQUE -->
+        <section class="activity-detail-section" id="pasteque">
+            <div class="activity-row">
+                <div class="activity-image">
+                    <img src="images/pasteque.jpeg" alt="Champ de Pastèques">
+                </div>
+                <div class="activity-content">
+                    <h2>Culture de la Pastèque</h2>
+                    <p>Nos pastèques sont cultivées pour offrir une fraîcheur et une douceur incomparables. Riches en
+                        eau et en vitamines, elles sont le fruit idéal pour se désaltérer sous le soleil du Sénégal.
+                        Nous veillons à une récolte à maturité parfaite pour garantir un goût sucré et une chair
+                        croquante.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MELON -->
+        <section class="activity-detail-section" id="melon">
+            <div class="activity-row">
+                <div class="activity-image">
+                    <img src="images/melon.jpeg" alt="Champ de Melons">
+                </div>
+                <div class="activity-content">
+                    <h2>Culture du Melon</h2>
+                    <p>Le melon de Keur Yaye Mareme est réputé pour son parfum envoûtant et sa chair juteuse. Nous
+                        sélectionnons les meilleures variétés pour offrir un produit de qualité supérieure, cultivé avec
+                        soin pour préserver toutes ses qualités gustatives.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOMATE -->
+        <section class="activity-detail-section" id="tomate">
+            <div class="activity-row">
+                <div class="activity-image">
+                    <img src="images/tomate.jpeg" alt="Champ de Tomates">
+                </div>
+                <div class="activity-content">
+                    <h2>Culture de la Tomate</h2>
+                    <p>Indispensable dans la cuisine sénégalaise, la tomate occupe une place importante dans nos champs.
+                        Nous produisons des tomates rouges, fermes et savoureuses, parfaites pour les sauces, les
+                        salades et les plats mijotés. Notre production respecte des normes strictes pour garantir des
+                        produits sains.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARACHIDES -->
+        <section class="activity-detail-section" id="arachide">
+            <div class="activity-row">
+                <div class="activity-image">
+                    <img src="images/arachide.jpg" alt="Champ d'Arachides">
+                </div>
+                <div class="activity-content">
+                    <h2>Culture de l'Arachide</h2>
+                    <p>L'arachide est une culture emblématique du Sénégal. Chez Keur Yaye Mareme, nous la cultivons avec
+                        fierté. Nos arachides sont de première qualité, idéales pour la consommation directe, la
+                        transformation en pâte ou en huile, contribuant ainsi à l'économie locale.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- OIGNONS -->
+        <section class="activity-detail-section" id="oignon">
+            <div class="activity-row">
+                <div class="activity-image">
+                    <img src="images/oignon.jfif" alt="Champ d'Oignons">
+                </div>
+                <div class="activity-content">
+                    <h2>Culture de l'Oignon</h2>
+                    <p>Nous produisons des oignons de qualité, connus pour leur bonne conservation et leur goût prononcé
+                        qui relève tous vos plats. Du Yassa aux marinades, nos oignons sont un ingrédient de choix pour
+                        toutes les cuisinières et cuisiniers.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <section class="bottom-section">
+        <div class="container bottom-content">
+            <div class="contact-form" style="width: 100%; flex-basis: 100%;">
+                <h2 style="text-align: center;">Intéressé par nos produits ?</h2>
+                <p style="text-align: center; margin-bottom: 20px;">Contactez-nous pour passer commande ou pour en
+                    savoir plus sur nos récoltes.</p>
+                <div style="text-align: center;">
+                    <p style="font-weight: 700; font-size: 1.2rem; color: var(--color-primary);">+221 77 053 92 94 ou
+                        +221 77 382 17 89</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="links">
+                <a href="politique-confidentialite.html">Politique de confidentialité</a>
+                <a href="conditions-utilisation.html">Conditions d'utilisation</a>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p class="copyright">© 2023 Enracinez RIZ & Co. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
